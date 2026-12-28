@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rand Aljarbou portfolio</title>
+<meta name="description" content="Rand Aljarbou builds mobile apps with Flutter. See Rifq, Wathiq, Ajras and Bayyinah.">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://randjur.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://randjur.github.io/">
+<meta property="og:title" content="Rand Aljarbou, Software Engineer">
+<meta property="og:description" content="Flutter apps for the Saudi market: AjrasPay, Ajras, Rifq and more.">
+<meta property="og:image" content="https://randjur.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500&family=Jersey+10&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#05070d;--card:#0b101c;--ink:#f3f6ff;--mute:#9aa6c0;--blue:#2466ff;--sky:#7fb0ff;--line:#222c42}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Poppins,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+.col{width:min(640px,100% - 32px);margin-inline:auto}
+section{padding-top:clamp(80px,11vw,130px)}
+.head{text-align:center;margin-bottom:52px}
+h2{font-size:clamp(38px,7vw,56px);line-height:1.1;font-weight:300;letter-spacing:-.02em}
+h2 b{font-weight:600}
+.head p{max-width:32ch;margin:16px auto 0}
+.mute{color:var(--mute)}
+header{position:sticky;top:16px;z-index:6;padding-top:24px}
+nav{display:flex;align-items:center;justify-content:space-between;background:#0b101cf7;border:1px solid var(--line);border-radius:99px;padding:7px 7px 7px 20px}
+nav a{padding:10px 12px;text-decoration:none;font-size:16px}
+nav a:last-child{background:var(--blue);color:#fff;border-radius:99px;padding-inline:24px;font-weight:500}
+.hero{position:relative;padding:56px 0 20px;isolation:isolate;background:radial-gradient(48% 34% at 78% 40%,#1238a8aa,transparent),radial-gradient(42% 32% at 18% 64%,#0a4a8f88,transparent)}
+.run{position:absolute;z-index:-1;inset-inline:0;top:52%;overflow:hidden;white-space:nowrap;font:400 190px/1 "Jersey 10",monospace;color:#16254a}
+.run div{display:inline-block;animation:run 40s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+.phone{width:min(620px,100% - 24px);margin-inline:auto;position:relative;padding:12px;border-radius:92px;background:linear-gradient(130deg,#aeb8cc,#4b5468 28%,#8b95aa 62%,#343b4b);container-type:inline-size}
+.phone:before,.phone:after{content:"";position:absolute;width:5px;background:#8b95aa;border-radius:3px}
+.phone:before{left:-5px;top:190px;height:86px;box-shadow:0 110px #8b95aa}
+.phone:after{right:-5px;top:230px;height:130px}
+.screen{border-radius:80px;overflow:hidden;background:#04060c;border:6px solid #000;position:relative}
+.home{display:block;width:100%;height:auto}
+.name{position:absolute;left:7cqw;right:7cqw;top:45cqw;text-shadow:0 2px 24px #000a}
+.name p{font-size:max(15px,3.2cqw);font-weight:500}
+h1{font-size:16cqw;line-height:.98;font-weight:600;letter-spacing:-.03em}
+h1 span{display:block;font-weight:300;text-align:right}
+.sheet{position:relative;margin-top:-20cqw;background:linear-gradient(#070b16f2,#04060c 40%);border-radius:44px 44px 0 0;padding:18px 9cqw 44px}
+.sheet:before{content:"";display:block;width:150px;height:8px;border-radius:9px;background:#fff;margin:0 auto 38px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.soc{display:flex;gap:10px;flex:none}
+.soc a{width:50px;height:50px;border-radius:50%;background:#1b2438;display:grid;place-items:center}
+.soc svg{width:21px}
+.say{font-size:clamp(28px,7cqw,42px);line-height:1.22;font-weight:300;letter-spacing:-.02em;text-wrap:balance;margin:38px 0 36px}
+.say b{font-weight:500}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:18px;min-height:58px;padding:0 26px;border-radius:99px;border:1px solid #38435c;text-decoration:none;font-weight:500}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff;padding-right:6px}
+.btn i{width:46px;height:46px;border-radius:50%;background:#04060c;display:grid;place-items:center}
+.btn svg{width:18px}
+.foot{margin-top:44px;font-size:16px}
+.bento{display:grid;grid-template-columns:1.8fr 1fr;gap:12px;margin-top:88px}
+.bento>div{border:1px solid var(--line);border-radius:34px;padding:24px 26px;background:linear-gradient(#0a0e19,#101728);min-height:236px;display:flex;flex-direction:column;justify-content:space-between}
+.bento .wide{grid-column:1/-1}
+.bento .hot{background:var(--blue);border-color:var(--blue);color:#fff}
+.bento h3{font-size:24px;line-height:1.25;font-weight:500}
+.wide h3{font-size:38px;font-weight:300;line-height:1.15}.wide b{font-weight:500}
+.px{font:400 96px/.8 "Jersey 10",monospace;text-align:right}
+.bento .px.sm{font-size:56px;color:var(--sky)}
+.add{border:1.5px dashed #3f63b5;border-radius:16px;padding:12px 16px;color:#b9c9ee;font-size:15px}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:44px 14px}
+.tools li{border:1px solid #2a3550;border-radius:99px;background:#000;padding:6px 6px 58px;text-align:center;font-weight:500;transition:border-color .2s}
+.tools li:hover{border-color:var(--sky)}
+.tools div{aspect-ratio:1/.98;border-radius:80px 80px 12px 12px;background:#0f1627;display:grid;place-items:center;margin-bottom:22px}
+.tools img{width:60%;aspect-ratio:1;object-fit:contain}
+.stack{display:grid;gap:28px}
+article{position:sticky;top:112px;border:1px solid var(--line);border-radius:38px;background:linear-gradient(#000,#101728);overflow:hidden}
+article div{overflow:hidden;aspect-ratio:694/421;border-radius:0 0 34px 34px}
+article img{display:block;width:100%;height:100%;object-fit:cover;scale:1.015}
+.txt{padding:26px 32px 32px}
+h3{font-size:27px;font-weight:500;line-height:1.3}
+.txt p{margin-top:6px}
+[lang=ar]{font-family:"IBM Plex Sans Arabic",sans-serif}
+.contact{border:1px solid #2d4fa6;border-radius:38px;background:linear-gradient(160deg,#0b1f5c,#04060c 60%);padding:clamp(28px,7vw,48px)}
+.contact h2{margin-bottom:36px}.contact b{display:block}
+.contact li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid #2a3a66}
+.contact li b{font-weight:500}
+footer{text-align:center;padding:48px 0;color:var(--mute);font-size:15px}
+@media(max-width:560px){nav{padding-left:6px}nav a{padding-inline:9px;font-size:14px}nav a:last-child{padding-inline:16px}
+.phone{border-radius:58px;padding:8px}.screen{border-radius:50px;border-width:4px}.phone:before{top:110px;height:50px;box-shadow:0 66px #8b95aa}.phone:after{top:130px;height:76px}
+.sheet{border-radius:32px 32px 0 0;padding-bottom:36px}.sheet:before{width:96px;height:6px;margin-bottom:28px}.run{font-size:120px}
+.bento>div{min-height:190px;border-radius:26px;padding:20px}.bento h3{font-size:19px}.wide h3{font-size:30px}.px{font-size:76px}.bento{grid-template-columns:1.35fr 1fr}.bento .px.sm{font-size:38px}.bento>div{padding:18px}
+.tools{grid-template-columns:1fr 1fr;gap:20px 14px}.tools li{padding-bottom:44px}.txt{padding:22px 24px 26px}article{border-radius:28px}}
+@media(prefers-reduced-motion:reduce){.run div{animation:none}html{scroll-behavior:auto}}
+/* motion */
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+.rise,.tools li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+@keyframes rise{from{opacity:.15;transform:translateY(70px) scale(.94)}}
+.phone{animation:lean linear both;animation-timeline:scroll();animation-range:0 900px}
+@keyframes lean{to{transform:perspective(1400px) rotateX(9deg) scale(.95)}}}}
+.skills{margin:64px 0 0;border-top:1px solid var(--line)}
+.skills div{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.skills dt{font-weight:500}.skills dd,.chips{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills span,.chips span{border:1px solid #2f3d5f;border-radius:99px;padding:4px 14px;font-size:15px;background:#0b1224}
+/* experience dial */
+#experience{height:480vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden;padding-top:112px;text-align:center;background:radial-gradient(60% 55% at 50% 70%,#0d2c7a99,transparent)}
+.dial{--r:min(86vw,520px);position:absolute;left:50%;top:252px;width:calc(var(--r)*2);height:calc(var(--r)*2);margin-left:calc(var(--r)*-1);will-change:transform}
+.dial svg{width:100%;display:block}
+.dial span{position:absolute;left:50%;top:50%;width:150px;margin:-15px 0 0 -75px;font-weight:500;color:#6f80a8;transition:color .3s;white-space:nowrap}
+.dial span.on{color:var(--sky)}
+.pin{position:absolute;left:50%;top:244px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 7px #2466ff44,0 0 40px 8px #2466ff}
+.steps{list-style:none;margin:0;padding:0;position:absolute;top:296px;left:50%;width:min(560px,100% - 40px);translate:-50%}
+.steps li{position:absolute;inset:0 0 auto;opacity:0;visibility:hidden;transform:translateY(var(--y,50px)) scale(.96);transition:opacity .35s,transform .45s,visibility .35s}
+.steps li.on{opacity:1;visibility:visible;transform:none}
+.steps h3{font-size:clamp(28px,6vw,42px);font-weight:300;line-height:1.12;letter-spacing:-.02em}
+.steps .at{display:inline-block;background:#fff;color:#0a1230;font-weight:600;border-radius:99px;padding:8px 22px;margin:18px 0 20px}
+.steps p{text-wrap:balance;color:#c3cde6;font-size:16px;line-height:1.55;margin-bottom:12px}
+.steps .chips{justify-content:center;margin-top:18px}
+.jump{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center}
+.jump button{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.jump button:before{content:"";width:10px;height:10px;border-radius:9px;background:#3b4a70;transition:width .3s,background .3s}
+.jump button.on:before{width:32px;background:var(--blue)}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:-2px;border-radius:12px}
+@media(max-height:639px),(prefers-reduced-motion:reduce){#experience{height:auto}.stage{position:static;height:auto;padding-top:0}.dial,.pin,.jump{display:none}.steps{position:static;translate:none;margin:40px auto 0}.steps li{position:static;opacity:1;visibility:visible;transform:none;border-top:1px solid var(--line);padding:30px 0}.steps li:before{content:attr(data-w);display:block;color:var(--sky);margin-bottom:8px}}
+/* project cards and pages */
+a.card{position:sticky;top:112px;display:block;text-decoration:none;border:1px solid var(--line);border-radius:38px;background:linear-gradient(#000,#101728);overflow:hidden}
+.pic{overflow:hidden;aspect-ratio:694/421;border-radius:0 0 34px 34px}
+.pic img{display:block;width:100%;height:100%;object-fit:cover;scale:1.015;transition:scale .5s}
+a.card:hover .pic img{scale:1.06}
+.txt{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.go{flex:none;width:66px;height:66px;border-radius:50%;border:1px solid #4a5878;display:grid;place-items:center;transition:.25s}
+.go svg{width:24px}a.card:hover .go,a.card:focus-visible .go{background:var(--blue);border-color:var(--blue);rotate:45deg}
+#case{padding-top:44px}
+#case .pic{border:1px solid var(--line);border-radius:38px}
+.back{display:inline-flex;min-height:44px;align-items:center;gap:10px;text-decoration:none;color:var(--mute);margin-bottom:14px}
+#case h1{font-size:clamp(46px,10vw,76px);line-height:1.05;margin:40px 0 14px;text-align:start}
+#case h1 span{display:inline;font-weight:300;font-size:.7em}
+.lead{font-size:20px;color:#c3cde6}
+#case .row{margin-top:26px}
+#case .bento{margin-top:44px}
+#case .bento>div{min-height:176px}
+.bento small{font-size:16px;opacity:.85}
+.panel{border:1px solid #2a3550;border-radius:34px;background:linear-gradient(#000,#111a2e);padding:34px 36px;margin-top:14px}
+.panel h2{font-size:28px;font-weight:500;margin-bottom:16px;letter-spacing:0}
+.panel li{padding:12px 0;border-top:1px solid var(--line);color:#c3cde6}.panel li:first-child{border:0;padding-top:0}
+.next{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;margin-top:70px;padding:28px 0;border-block:1px solid var(--line);font-size:clamp(24px,5vw,36px);font-weight:500}
+.next small{display:block;font-size:16px;font-weight:400;color:var(--mute)}
+.next:hover .go{background:var(--blue)}
+#copy{min-height:36px;margin-left:8px;border:1px solid #4668b8;border-radius:99px;background:none;color:inherit;font:inherit;font-size:14px;padding:0 14px;cursor:pointer}
+.contact li{flex-wrap:wrap}[hidden]{display:none!important}
+@media(max-width:560px){nav a{padding-inline:7px;font-size:13px}nav a:last-child{padding-inline:13px}.skills div{grid-template-columns:1fr;gap:12px}.panel{padding:26px 22px;border-radius:26px}.go{width:52px;height:52px}a.card,#case .pic{border-radius:28px}.steps p{font-size:15px}.steps .at{margin:12px 0 14px}.dial{top:226px}.pin{top:218px}.steps{top:262px}.stage{padding-top:104px}.stage h2{font-size:36px}}
+</style>
+</head>
+<body>
+<header class="col"><nav aria-label="Main"><a href="#about">About</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<main id="home">
+<div class="hero" id="about">
+  <div class="run" aria-hidden="true"><div>Explore my apps &nbsp; Explore my apps &nbsp; Explore my apps &nbsp; Explore my apps &nbsp; </div></div>
+  <div class="phone"><div class="screen">
+    <img class="home" src="img/home.jpg" width="1206" height="1350" alt="Phone home screen with the Ajras Pay, Ajras, Rifq and Bayyinah apps">
+    <div class="name"><p>Hello, I’m</p><h1>Rand <span>Aljarbou</span></h1></div>
+    <div class="sheet">
+      <div class="bar"><p class="mute">I’m a Software Engineer and<br>AI/ML Enthusiast</p>
+        <div class="soc"><a href="https://www.linkedin.com/in/rand-aljarbou-0236112a7" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></a><a href="mailto:Randaljarbou@outlook.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></div></div>
+      <p class="say">“I design and code beautifully <b>simple things and I love what I do”</b></p>
+      <div class="row"><a class="btn main" href="#projects">My Works <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M8 5h11v11"/></svg></i></a><a class="btn" href="#contact">Contact me</a></div>
+      <p class="foot mute">Available Worldwide</p>
+    </div>
+  </div></div>
+</div>
+<div class="col bento">
+  <div class="wide rise"><h3>Flutter apps for the <b>Saudi market</b></h3><p class="mute">I own features end to end, from requirements and API integration to Nafath, payments, testing and store release. A background in business analysis keeps each feature tied to a real need.</p></div>
+  <div class="hot rise"><h3>Apps live on the App Store and Google Play</h3><p class="px">2</p></div>
+  <div class="rise"><h3>Main framework</h3><p class="px sm">Flutter</p></div>
+</div>
+<section id="tools"><div class="col">
+  <div class="head"><h2>Mastered <b>Tools</b></h2><p class="mute">What I use to design, build and ship mobile apps.</p></div>
+  <ul class="tools" id="t"></ul>
+  <dl class="skills rise" id="k"></dl>
+</div></section>
+<section id="experience" aria-label="Experience">
+  <div class="stage">
+    <h2>My <b>Experience</b></h2>
+    <div class="dial" id="dial" aria-hidden="true"><svg viewBox="0 0 1000 1000"><circle cx="500" cy="500" r="497" fill="none" stroke="#5f86d8" stroke-width="4" stroke-linecap="round" stroke-dasharray=".1 15.500"/></svg></div>
+    <div class="pin" aria-hidden="true"></div>
+    <ol class="steps" id="steps"></ol>
+    <div class="jump" id="jump" role="group" aria-label="Go to a step"></div>
+  </div>
+</section>
+<section id="projects"><div class="col">
+  <div class="head"><h2>Projects <b>Done</b></h2><p class="mute">Open any project to read its story.</p></div>
+  <div class="stack" id="stack"></div>
+</div></section>
+<section id="contact"><div class="col"><div class="contact">
+  <h2>Contact <b>For Work</b></h2>
+  <ul><li><b>Email</b><span>Randaljarbou@outlook.com <button id="copy">Copy</button></span></li><li><b>LinkedIn</b><a href="https://www.linkedin.com/in/rand-aljarbou-0236112a7" target="_blank" rel="noopener">Rand Aljarbou</a></li></ul>
+</div></div></section>
+</main>
+<main id="case" class="col" hidden></main>
+<footer>Rand Aljarbou</footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
